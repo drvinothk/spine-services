@@ -140,6 +140,14 @@ nav a:hover { color:#4da3ff; }
 .faq-item[open] summary::after { content:"\2212"; }
 .faq-item summary:focus-visible { outline:2px solid #4da3ff; outline-offset:2px; border-radius:14px; }
 .faq-item p { margin:0; padding:0 22px 18px; color:#a7b0c0; font-size:15px; }
+.alchemy-box { max-width:900px; margin:0 auto; text-align:center; }
+.alchemy-tagline { color:#7cc2ff; font-style:italic; font-size:18px; margin:0 0 14px; }
+.alchemy-box > p { color:#a7b0c0; margin:0 0 18px; }
+.alchemy-issues { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:0 0 22px; padding:0; list-style:none; }
+.alchemy-issues li { background:rgba(77,163,255,0.06); border:1px solid rgba(77,163,255,0.2); border-radius:8px; padding:8px 14px; font-size:14px; color:#e9edf5; }
+.alchemy-issues li span { color:#a7b0c0; }
+.alchemy-cta { display:inline-block; padding:12px 20px; border-radius:6px; background:#4da3ff; color:#000; font-weight:600; text-decoration:none; transition:transform 0.2s ease, box-shadow 0.2s ease; }
+.alchemy-cta:hover { transform:translateY(-2px); box-shadow:0 6px 20px rgba(77,163,255,0.4); }
 footer { text-align:center; padding:20px; color:#888; }
 @media(max-width:900px){ header { flex-direction:column; gap:20px; } .hero { flex-direction:column; } .hero-text { max-width:100%; text-align:center; } .hero-image { max-width:100%; } .grid { grid-template-columns:1fr; } .impact-grid { grid-template-columns:1fr; } .offerings-row { grid-template-columns:1fr; } .team { grid-template-columns:1fr; } .calendly-inline-widget { width:100%; max-width:100%; height:460px; } }
 .leader-card { background:#0c1220; border:1px solid #1a2338; border-radius:14px; padding:28px; display:flex; flex-direction:column; gap:20px; }
@@ -305,6 +313,20 @@ nav a:hover::after { width:100%; }
     <span class="testimonial-attribution"> &mdash; CSO, Global Pharma </span>
   </div>
 </section>
+<section class="section" id="pharma-alchemy">
+  <h2 class="reveal">Pharma Alchemy</h2>
+  <div class="alchemy-box content-box reveal">
+    <p class="alchemy-tagline">Bench to Bullion: decoding tomorrow&rsquo;s blockbusters from today&rsquo;s pipeline data.</p>
+    <p>Our pipeline intelligence newsletter. Each issue is a critical, independent analysis of one pipeline asset, covering the biology, mechanism, clinical evidence, competitive landscape, commercial opportunity and risks, and ends with an Alchemy Score.</p>
+    <ul class="alchemy-issues">
+      <li>Muzastotug <span>&middot; colorectal cancer</span></li>
+      <li>Zipalertinib <span>&middot; lung cancer</span></li>
+      <li>Zilebesiran <span>&middot; hypertension</span></li>
+      <li>IDE397 <span>&middot; MTAP-deleted cancers</span></li>
+    </ul>
+    <a class="alchemy-cta" href="#" target="_blank" rel="noopener" data-todo="newsletter-link">Read Pharma Alchemy on LinkedIn</a>
+  </div>
+</section>
 <section class="section" id="people">
   <h2 class="reveal">Leadership</h2>
   <div class="team">
@@ -336,6 +358,7 @@ nav a:hover::after { width:100%; }
           <p class="leader-role">B.Sc., M.A. | 12 years | Head Admin</p>
         </div>
       </div>
+      <p class="leader-bio">Leads administration and operations at Spine Services, covering contracts, vendor coordination, documentation and day-to-day business processes. Keeps engagements running smoothly from kickoff to delivery, so client teams can stay focused on the work that matters.</p>
     </div>
     <div class="leader-card tilt-box reveal">
       <div class="leader-top">
@@ -345,6 +368,7 @@ nav a:hover::after { width:100%; }
           <p class="leader-role">MBA | 22 years | Head HR</p>
         </div>
       </div>
+      <p class="leader-bio">Leads talent acquisition, onboarding and people practices at Spine Services. Builds and supports the specialist teams behind our flexible FTE and GCC models, matching the right expertise to each client&rsquo;s workflows and operating rhythm.</p>
     </div>
   </div>
 </section>
